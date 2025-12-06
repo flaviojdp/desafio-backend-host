@@ -32,7 +32,7 @@ public class CodinomeService {
 
     private List<String> buscarCodinome(GrupoCodinome grupoCodinome) throws JsonProcessingException {
         return codinomeRepositoryFactory.create(grupoCodinome)
-                .listarCodinomes();
+                .listarCodinomes().getCodinomes();
     }
 
     private String sortearCodinome(List<String> codinomesDisponiveis) {
