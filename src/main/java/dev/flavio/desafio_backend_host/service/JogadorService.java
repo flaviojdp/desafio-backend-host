@@ -27,4 +27,8 @@ public class JogadorService {
     private List<String> codinomesEmUso(final GrupoCodinome grupoCodinome) {
         return jogadorRepository.listarCodinomesPorGrupo(grupoCodinome);
     }
+
+    public List<Jogador> listarJogadores(){
+        return jogadorRepository.listarJogadores();
+    }
 }
