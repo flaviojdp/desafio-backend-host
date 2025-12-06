@@ -6,10 +6,12 @@ import dev.flavio.desafio_backend_host.model.GrupoCodinome;
 import dev.flavio.desafio_backend_host.web.LigaDaJusticaDTO;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.MediaType;
+import org.springframework.stereotype.Repository;
 import org.springframework.web.client.RestClient;
 
 import java.util.List;
 
+@Repository
 public class LigaDaJusticaRepository implements CodinomeRepository{
     @Override
     public List<String> listarCodinomes() throws JsonProcessingException {
